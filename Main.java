@@ -6,10 +6,7 @@ public class Main {
         System.out.println("How can I assist you today?");
 
         while (true) {
-            String userInput = scanner.nextLine()
-                      .trim()
-                      .replaceAll("\\s+", " ") // replace multiple spaces with single space
-                      .toLowerCase();
+            String userInput = scanner.nextLine().trim().replaceAll("[^a-zA-Z0-9]+", " ");
 
 
             // Process user input

@@ -1,9 +1,10 @@
 import java.util.HashMap;
 import java.util.Map;
 import java.util.Set;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
 public class Chatbot {
-    // categories and responses
     // final, static -> shared, constant reference for all instances of the class, 
     private static final Map<String, String[]> CATEGORIES = initializeCategoriesMap();
     private static final Map<String, String> RESPONSES = initializeResponsesMap();
@@ -27,6 +28,7 @@ public class Chatbot {
     }
 
     public static String processUserInput(String input) {
+                        
         if (input.equalsIgnoreCase("yes"))
             return getCategoriesList();
         if (input.equals("0") || input.equalsIgnoreCase("no")|| input.equalsIgnoreCase("exit") ) {
